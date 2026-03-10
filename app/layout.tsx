@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'MVP Calculator | Estimate Your Project Cost',
+  description: 'Calculate the estimated cost and timeline for your Minimum Viable Product development',
   generator: 'v0.app',
   icons: {
     icon: [
