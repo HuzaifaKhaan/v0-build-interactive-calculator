@@ -429,9 +429,9 @@ export function MVPCalculator() {
         {/* Footer */}
         <div className="px-5 sm:px-8 py-4 sm:py-6 border-t border-border/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-center gap-2 order-2 sm:order-1">
-            <span className="text-primary text-xs sm:text-sm font-medium cursor-pointer hover:underline">
+            <a href="#" className="text-primary text-xs sm:text-sm font-medium cursor-pointer hover:underline">
               Consult Estimation Expert
-            </span>
+            </a>
             <Badge className="bg-pink-50 text-pink-600 border-pink-200 hover:bg-pink-50 text-[10px] sm:text-xs px-1.5 sm:px-2">
               {"It's Free"}
             </Badge>
@@ -494,7 +494,7 @@ function SelectionCard({ selected, onClick, icon, iconBg, label, description }: 
     <button
       onClick={onClick}
       className={`
-        relative p-4 sm:p-6 rounded-xl transition-all duration-200 text-center w-full
+        relative p-4 sm:p-6 rounded-xl transition-all duration-200 text-center w-full cursor-pointer
         bg-muted/40 hover:bg-muted/60
         ${selected 
           ? "border-[2.5px] border-primary shadow-sm" 
@@ -525,7 +525,7 @@ function FeatureCard({ selected, onClick, icon, label }: FeatureCardProps) {
     <button
       onClick={onClick}
       className={`
-        relative p-3 sm:p-4 rounded-xl transition-all duration-200 text-center w-full
+        relative p-3 sm:p-4 rounded-xl transition-all duration-200 text-center w-full cursor-pointer
         bg-muted/40 hover:bg-muted/60
         ${selected 
           ? "border-[2.5px] border-primary bg-primary/5 shadow-sm" 
