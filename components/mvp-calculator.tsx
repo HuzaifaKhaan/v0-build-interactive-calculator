@@ -17,14 +17,14 @@ interface Feature {
 }
 
 const features: Feature[] = [
-  { id: "auth", name: "Authentication", baseCost: 2500, timeWeeks: 1.5 },
-  { id: "payments", name: "Payments", baseCost: 3000, timeWeeks: 1.5 },
-  { id: "notifications", name: "Notifications", baseCost: 2500, timeWeeks: 1 },
-  { id: "chat", name: "Real-time Chat", baseCost: 5000, timeWeeks: 2.5 },
-  { id: "analytics", name: "Analytics", baseCost: 4000, timeWeeks: 2 },
-  { id: "ai", name: "AI Features", baseCost: 8000, timeWeeks: 4 },
-  { id: "admin", name: "Admin Panel", baseCost: 4000, timeWeeks: 2 },
-  { id: "integrations", name: "API Integration", baseCost: 3500, timeWeeks: 2 },
+  { id: "auth", name: "Authentication", baseCost: 800, timeWeeks: 1.5 },
+  { id: "payments", name: "Payments", baseCost: 950, timeWeeks: 1.5 },
+  { id: "notifications", name: "Notifications", baseCost: 600, timeWeeks: 1 },
+  { id: "chat", name: "Real-time Chat", baseCost: 1400, timeWeeks: 2.5 },
+  { id: "analytics", name: "Analytics", baseCost: 1100, timeWeeks: 2 },
+  { id: "ai", name: "AI Features", baseCost: 2200, timeWeeks: 4 },
+  { id: "admin", name: "Admin Panel", baseCost: 1200, timeWeeks: 2 },
+  { id: "integrations", name: "API Integration", baseCost: 900, timeWeeks: 2 },
 ]
 
 const timelines = [
@@ -384,10 +384,10 @@ export function MVPCalculator() {
                 <div className="bg-muted/50 rounded-xl p-4 sm:p-6">
                   <p className="text-xs sm:text-sm text-muted-foreground mb-1 sm:mb-2">Estimated Cost</p>
                   <p className="text-2xl sm:text-4xl font-bold text-foreground mb-1">
-                    ${estimate.cost.toLocaleString()}
+                    £{estimate.cost.toLocaleString()}
                   </p>
                   <p className="text-xs sm:text-sm text-muted-foreground">
-                    Range: ${estimate.minCost.toLocaleString()} - ${estimate.maxCost.toLocaleString()}
+                    Range: £{estimate.minCost.toLocaleString()} - £{estimate.maxCost.toLocaleString()}
                   </p>
                 </div>
                 <div className="bg-muted/50 rounded-xl p-4 sm:p-6">
