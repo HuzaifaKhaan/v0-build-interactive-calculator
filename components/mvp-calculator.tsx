@@ -497,7 +497,7 @@ function SelectionCard({ selected, onClick, icon, iconBg, label, description }: 
         relative p-4 sm:p-6 rounded-xl transition-all duration-200 text-center w-full
         bg-muted/40 hover:bg-muted/60
         ${selected 
-          ? "border-2 border-dashed border-primary" 
+          ? "border-[2.5px] border-primary shadow-sm" 
           : "border-2 border-transparent"
         }
       `}
@@ -528,7 +528,7 @@ function FeatureCard({ selected, onClick, icon, label }: FeatureCardProps) {
         relative p-3 sm:p-4 rounded-xl transition-all duration-200 text-center w-full
         bg-muted/40 hover:bg-muted/60
         ${selected 
-          ? "border-2 border-dashed border-primary bg-primary/5" 
+          ? "border-[2.5px] border-primary bg-primary/5 shadow-sm" 
           : "border-2 border-transparent"
         }
       `}
