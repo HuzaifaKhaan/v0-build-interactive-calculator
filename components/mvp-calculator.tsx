@@ -229,7 +229,7 @@ export function MVPCalculator() {
   const estimate = calculateEstimate()
 
   return (
-    <div className="w-full max-w-4xl mx-auto px-4 sm:px-0">
+    <div className="w-full max-w-5xl mx-auto px-4 sm:px-0">
       <div className="bg-card rounded-2xl shadow-sm border border-border/50 overflow-hidden">
         {/* Progress Bar */}
         <div className="px-5 sm:px-8 pt-6 sm:pt-8 pb-4">
@@ -469,13 +469,6 @@ export function MVPCalculator() {
         </div>
       </div>
 
-      {/* Embed Code */}
-      <div className="mt-4 sm:mt-6 p-3 sm:p-4 bg-card rounded-xl border border-dashed border-border/50">
-        <p className="text-xs sm:text-sm font-medium text-foreground mb-2">Embed This Calculator</p>
-        <code className="block text-[10px] sm:text-xs bg-muted p-2 sm:p-3 rounded-lg text-muted-foreground break-all select-all">
-          {`<iframe src="YOUR_DOMAIN/embed" width="100%" height="600" frameborder="0" style="border-radius:16px;"></iframe>`}
-        </code>
-      </div>
     </div>
   )
 }
